@@ -1,0 +1,9 @@
+flask
+flask-cors
+python-dotenv
+google-genai
+scikit-learn
+joblib
+pandas
+matplotlib
+jupyter
